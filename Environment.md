@@ -13,5 +13,11 @@ To automatically setup your environment, I recommend to add the following lines 
     export CROSS_COMPILE=arm-linux-gnueabihf-
     source <Xilinx Tools installation directory>/ISE_DS/settings64.sh # use settings32.sh on 32-bit operating systems
 
+### Add u-boot tools to path
+These tools are needed to build the kernel. Go to `u-boot/u-boot-xlnx/tools` and execute the following command:
+
+    export PATH=`pwd`:$PATH
+
 # Links
 * http://www.wiki.xilinx.com/Install+Xilinx+Tools#x-Task%20Description-Setting%20Up%20the%20Tools
+* http://www.wiki.xilinx.com/Build+U-Boot
