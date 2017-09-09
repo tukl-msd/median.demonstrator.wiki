@@ -47,9 +47,9 @@ The following package is needed to successfully build an u-boot:
     sudo yum install openssl-devel
 
 ### Add u-boot tools to path
-These tools are needed to build the kernel. Go to `u-boot/u-boot-xlnx/tools` and execute the following command:
+These tools are needed to build the kernel. Add `u-boot/u-boot-xlnx/tools` to your path variable by adding the following line to ~/.bashrc:
 
-    export PATH=`pwd`:$PATH
+    export PATH=<path-to-u-boot/tools>:$PATH
 
 # Links
 * http://www.wiki.xilinx.com/Install+Xilinx+Tools#x-Task%20Description-Setting%20Up%20the%20Tools
