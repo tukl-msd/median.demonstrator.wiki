@@ -15,6 +15,11 @@ To automatically setup your environment, I recommend to add the following lines 
     export CROSS_COMPILE=arm-linux-gnueabihf-
     source <Xilinx Tools installation directory>/ISE_DS/settings64.sh # use settings32.sh on 32-bit operating systems
 
+## Use menuconfig
+To be able to use `make menuconfig`, the following package is needed:
+
+    sudo yum install ncurses-devel
+
 ## Device tree compiler
 
 ### Install packages
