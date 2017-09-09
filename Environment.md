@@ -15,6 +15,12 @@ To automatically setup your environment, I recommend to add the following lines 
     export CROSS_COMPILE=arm-linux-gnueabihf-
     source <Xilinx Tools installation directory>/ISE_DS/settings64.sh # use settings32.sh on 32-bit operating systems
 
+### Install cable drivers
+You need to install the calbe drivers to be able to program the zynqberry board.
+
+    cd <Vivado_install_dir>/data/xicom/cable_drivers/lin64/install_script/install_drivers
+    sudo ./install_drivers
+
 ## Use menuconfig
 To be able to use `make menuconfig`, the following package is needed:
 
