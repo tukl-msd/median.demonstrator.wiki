@@ -81,6 +81,11 @@ You need to change ttyPS0 to ttyPS1 to get the other file. Of course you can cha
 ## Exit chroot
 To leave this chroot environment, use the ```````exit``````` command.
 
+# Create filesystem.tar.gz
+Use the following command to build a compressed file container:
+
+    sudo tar -zcvf filesystem.tar.gz rootfs
+
 # Links
 
 * https://wiki.debian.org/QemuUserEmulation
