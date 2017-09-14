@@ -84,7 +84,7 @@ To leave this chroot environment, use the ```````exit``````` command.
 # Create filesystem.tar.gz
 Use the following command to build a compressed file container:
 
-    sudo tar -zcvf filesystem.tar.gz rootfs
+    sudo tar -zcvf filesystem.tar.gz -C rootfs ./
 
 # Links
 
