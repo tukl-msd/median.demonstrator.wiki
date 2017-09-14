@@ -96,7 +96,7 @@ The following files have to be copied to the boot partition:
 # Setup root partition
 Extract the content of filesystem.tar.gz to the root partition
 
-    sudo tar -xvf filsystem.tar.gz -C <path-to-root>
+    sudo tar -xvf filesystem.tar.gz -C <path-to-root>
 
 # Links
 
