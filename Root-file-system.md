@@ -50,6 +50,8 @@ To be able to use your network connection at startup, you need to add the follow
 
 If you change the MAC address of your ethernet phy, Linux will probably add a new controller configuration named eth1. In this scenario eth0 with the old MAC address is will be gone forever. So it would be helpful to rename eth1 to eth0 and simply forget the old eth0. To do this open ```````/etc/udev/rules.d/70-persistent-net.rules```````. Delete the old eth0 configuration and rename eth1 to eth0.
 
+> ZYNQBERRY SPECIAL: The LAN port of the zynqberry is not connected to the zynq peripherals but to an external USB-IC LAN9514. Thus, the network connection is named _enx00800f117000_.
+
 ## Configure Zynq UARTs
 If you want to use PS\_UART0 or PS\_UART1 as tty console, you need to make some modifications.
 
