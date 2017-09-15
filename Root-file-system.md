@@ -88,9 +88,19 @@ Use the following command to build a compressed file container:
 
     sudo tar -zcvf filesystem.tar.gz -C rootfs ./
 
-# Links
+# Configure webserver
+The webserver configuration can be done directly on the Zynqberry. Use the following command to install all needed packages:
 
+    apt-get install lighttpd php-cgi perl
+
+After installation configure the webserver to use php:
+
+    sudo lighty-enable-mod fastcgi
+    sudo lighty-enable-mod fastcgi-php 
+
+# Links
 * https://wiki.debian.org/QemuUserEmulation
 * https://wiki.ubuntu.com/ARM/RootfsFromScratch/QemuDebootstrap
 * http://www.wiki.xilinx.com/Ubuntu+on+Zynq
 * https://www.banym.de/linux/centos/change-network-device-name-from-eth1-back-to-eth0
+* https://wiki.ubuntuusers.de/lighttpd/
