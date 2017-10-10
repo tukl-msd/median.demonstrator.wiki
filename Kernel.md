@@ -57,5 +57,11 @@ Create new links to the kernel sources:
     ln -s /usr/src/linux /lib/modules/$(uname -r)/source
     ln -s /usr/src/linux /lib/modules/$(uname -r)/build
 
+# Device tree compiler
+After compiling the kernel a device tree compiler (dtc) is created. Use this dtc for all device trees.
+   
+    sudo ln -s <median.demonstrator>/kernel/linux-xlnx/scripts/dtc/dtc /usr/bin/dtc
+
+
 # Links
 * http://www.wiki.xilinx.com/Build+Kernel
