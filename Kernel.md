@@ -31,7 +31,7 @@ To build all kernel modules use the following command:
 First delete the old headers, then create new ones:
 
     rm -r ../rootfs/usr
-    make ARCH=arm headers_install INSTALL_HDR_PATH=../rootfs/usr/include
+    make ARCH=arm headers_install INSTALL_HDR_PATH=../rootfs/usr
 
 # Install modules
 First delete the old modules, then create new ones and delete the created links:
