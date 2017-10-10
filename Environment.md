@@ -26,25 +26,6 @@ To be able to use `make menuconfig`, the following package is needed:
 
     sudo yum install ncurses-devel
 
-## Device tree compiler
-
-### Install packages
-The following packages are needed to build the device tree compiler from sources:
-
-    sudo yum install flex bison
-
-### Clone source
-The sources of the device tree compiler are located in side a git repository. Therefore we need to clone it.
-
-    git clone https://git.kernel.org/pub/scm/utils/dtc/dtc.git
-
-### Build sources
-After cloning the git repository we build the sources and create a symbolic link to our created executable.
-
-    cd dtc/
-    make
-    sudo ln -s <path-to-dtc>/dtc /bin/dtc
-
 ## U-Boot
 
 ### Install additional packages
