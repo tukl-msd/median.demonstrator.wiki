@@ -95,8 +95,12 @@ The webserver configuration can be done directly on the Zynqberry. Use the follo
 
 After installation configure the webserver to use php:
 
-    sudo lighty-enable-mod fastcgi
-    sudo lighty-enable-mod fastcgi-php 
+    lighty-enable-mod fastcgi
+    lighty-enable-mod fastcgi-php 
+
+Add the user www-data to group root. This is ugly, but necessary to be able to change hardware with php:
+
+    usermod -a -G root www-data
 
 # Links
 * https://wiki.debian.org/QemuUserEmulation
