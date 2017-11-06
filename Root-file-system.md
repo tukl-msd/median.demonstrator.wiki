@@ -88,6 +88,34 @@ Use the following command to build a compressed file container:
 
     sudo tar -zcvf filesystem.tar.gz -C rootfs ./
 
+
+***
+**The following things can be executed directly on the target platform**
+***
+
+# Update the package manager
+Use the following command to update the package manager:
+
+    apt-get update
+
+# Install git
+Install the git packages that you are able to clone necessary repositories:
+
+    apt-get install git
+
+# Create anssh access (optional)
+Install the ssh package:
+
+    apt-get install sshd
+
+To be able to use to ssh connection with the root user go to `/etc/ssh/sshd_config` and uncomment the following line:
+
+    PermitRootLogin yes
+
+Restart the ssh service:
+
+    /etc/init.d/ssh restart
+
 # Configure webserver
 The webserver configuration can be done directly on the Zynqberry. Use the following command to install all needed packages:
 
@@ -98,9 +126,35 @@ After installation configure the webserver to use php:
     lighty-enable-mod fastcgi
     lighty-enable-mod fastcgi-php 
 
-Add the user www-data to group root. This is ugly, but necessary to be able to change hardware with php:
+# Install sudo
+The www-data user needs sudo rights to be able to change our hardware. So we need to install sudo:
 
-    usermod -a -G root www-data
+    apt-get install sudo
+
+Add the user www-data to sudoers-list:
+
+    adduser www-data sudo
+
+Change the sudo rules to allow www-data to use sudo without password authentication. Use `visudo` and change the the line to:
+
+    %sudo	ALL=(ALL:ALL) NOPASSWD: ALL
+
+
+***
+**Restart your system here**
+***
+
+
+# Create a folder for all bitstreams
+We need to create a folder in which all bitstreams are loaded:
+
+    mkdir /lib/firmware
+    chmod a+w /lib/firmware
+
+# Create a folder for the configuration file system
+We need to create a folder to mount the configfs:
+
+    mkdir /config
 
 # Links
 * https://wiki.debian.org/QemuUserEmulation
