@@ -57,5 +57,14 @@ Create new links to the kernel sources:
     ln -s /usr/src/linux /lib/modules/$(uname -r)/source
     ln -s /usr/src/linux /lib/modules/$(uname -r)/build
 
+## Developer environment
+To be able to develop on the Zynqberry, serveral things have to be done:
+
+    apt-get install gcc make
+    cd /usr/src/linux/
+    make ARCH=arm zynqberry_defconfig
+    make scripts
+    ln -s /usr/src/linux/scripts/dtc/dtc /usr/bin/dtc
+
 # Links
 * http://www.wiki.xilinx.com/Build+Kernel
