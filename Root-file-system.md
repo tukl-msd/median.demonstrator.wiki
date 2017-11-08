@@ -103,7 +103,7 @@ Install the git packages that you are able to clone necessary repositories:
 
     apt-get install git
 
-# Create anssh access (optional)
+# Create an ssh access (optional)
 Install the ssh package:
 
     apt-get install sshd
