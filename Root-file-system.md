@@ -20,6 +20,7 @@ After this first step, we need ```````chroot``````` to mount our fresh rootfs:
 
 Now we use debootstrap again to finish our root file system:
 
+    su
     /debootstrap/debootstrap --second-stage
 
 # Configure root file system
