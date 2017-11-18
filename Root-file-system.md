@@ -53,6 +53,20 @@ If you change the MAC address of your ethernet phy, Linux will probably add a ne
 
 > ZYNQBERRY SPECIAL: The LAN port of the zynqberry is not connected to the zynq peripherals but to an external USB-IC LAN9514. Thus, the network connection is named _enx00800f117000_.
 
+If no dhcp server is available a specified ip address should be used to make sure that a connection can be garanteed. Therefore please append the following lines to `/etc/dhcp/dhclient.conf`:
+
+    lease {
+        interface "enx00800f117000";
+        fixed-address 192.168.0.200;
+        medium "link0 link1";
+        option host-name "zynqberry";
+        option subnet-mask 255.255.255.0;
+        option broadcast-address 192.168.0.255;
+        renew 2 2200/1/12 00:00:01;
+        rebind 2 2200/1/12 00:00:01;
+        expire 2 2200/1/12 00:00:01;
+    }
+
 ## Configure Zynq UARTs
 If you want to use PS\_UART0 or PS\_UART1 as tty console, you need to make some modifications.
 
