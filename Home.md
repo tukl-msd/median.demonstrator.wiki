@@ -16,5 +16,11 @@
 ### Driver overview and dependencies:
 [[https://github.com/tukl-msd/median.demonstrator/blob/master/wiki_pictures/Aufbau.png]]
 
+### FPGA overview
+[[https://github.com/tukl-msd/median.demonstrator/blob/master/wiki_pictures/system.PNG]]
+
 ### Video output hardware
 [[https://github.com/tukl-msd/median.demonstrator/blob/master/wiki_pictures/Video_out.PNG]]
+
+### Video input hardware
+[[https://github.com/tukl-msd/median.demonstrator/blob/master/wiki_pictures/Video_in.PNG]]
