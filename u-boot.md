@@ -22,5 +22,8 @@ Before you can build the kernel, you need to build the u-boot. To build the kern
 
     make
 
+# Copy
+After that copy the file `.../median.demonstrator/u-boot/u-boot-xlnx/u-boot` to `.../median.demonstrator/u-boot/u-boot.elf`.
+
 # Links
 * http://www.wiki.xilinx.com/Build+U-Boot
