@@ -11,3 +11,10 @@
 3. [[Compile the Kernel|Kernel]]
 4. [[Create a root file system|Root file system]]
 5. [[Format SD Card|SD card]]
+
+## Architecture
+### Driver overview and dependencies:
+[[https://github.com/tukl-msd/median.demonstrator/blob/master/wiki_pictures/Aufbau.png]]
+
+### Video output hardware
+[[https://github.com/tukl-msd/median.demonstrator/blob/master/wiki_pictures/Video_out.PNG]]
