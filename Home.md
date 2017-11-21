@@ -6,6 +6,7 @@
 
 1. [[Create a FSBL|FSBL]]
 2. [[Create an U-Boot|u boot]]
+3. [[Create BOOT.bin|BOOT.bin]]
 3. [[Create a device tree|Device Tree]]
 3. [[Compile the Kernel|Kernel]]
 4. [[Create a root file system|Root file system]]
