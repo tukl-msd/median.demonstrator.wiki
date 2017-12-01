@@ -121,7 +121,7 @@ Install the git packages that you are able to clone necessary repositories:
 # Create an ssh access (optional)
 Install the ssh package:
 
-    apt-get install sshd
+    apt-get install ssh
 
 To be able to use to ssh connection with the root user go to `/etc/ssh/sshd_config` and uncomment the following line:
 
