@@ -60,10 +60,11 @@ Create new links to the kernel sources:
 ## Developer environment
 To be able to develop on the Zynqberry, serveral things have to be done:
 
-    apt-get install gcc make
+    apt-get install gcc make bc
     cd /usr/src/linux/
     make ARCH=arm zynqberry_defconfig
     make scripts
+    make prepare
     ln -s /usr/src/linux/scripts/dtc/dtc /usr/bin/dtc
 
 # Links
