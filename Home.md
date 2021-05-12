@@ -1,3 +1,12 @@
+# Hardware Median Filter Demonstrator on Zynqberry
+
+This project consists of several repos:
+* https://github.com/tukl-msd/median.demonstrator - Main repo with Wiki
+* https://github.com/tukl-msd/median.demonstrator.internal
+* https://github.com/tukl-msd/median.demonstrator.linux-xlnx
+* https://github.com/tukl-msd/median.demonstrator.u-boot-xlnx
+
+
 ## Setup a development environment
 
 [[Setup Environment|Environment]]
